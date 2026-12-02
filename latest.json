@@ -1,0 +1,10 @@
+{
+  "version": "1.9.27",
+  "notes": "1.9.27 hace más estable el envío automático: si falla la consulta de un tipo de comprobante se siguen revisando los demás, y un bloqueo pasajero del archivo local ya no detiene el envío (se reintenta solo). Sin internet o sin base, el aviso de error aparece una vez y no cada minuto. Las preferencias se guardan en un solo lugar.",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://sacfin-emisor-updates.vercel.app/SacfinEmisor-1.9.27-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2Z3THNhSnFoODc2YkJ0S2s1Rk9LSXlhZlVCeXZ4SThvOWhlN284RWdQSU9QSXlsTFJFK1d1c3lDcFlzUU5iWkxuL2V3a2NtdFJqQVJCQzVRVGVBTFd2TmJGZ0RWeGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI5OTAwCWZpbGU6U2FjZmluIEVtaXNvcl8xLjkuMjdfeDY0LXNldHVwLmV4ZQo1VGZucWpsT0ZEdXUrQUFHRWxMZTczUU02R3pUV1RhZVpPbVhsYWJWcHRWYnFaTjhrTHpDWjY1RjlYdWpoWVcvTWhWR2NaQlZtYUlkcnJrMmVlVWRDdz09Cg=="
+    }
+  }
+}
