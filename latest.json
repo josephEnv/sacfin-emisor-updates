@@ -1,0 +1,10 @@
+{
+  "version": "1.9.30",
+  "notes": "1.9.30 corrige el envío del RIDE por WhatsApp: si el mensaje de saludo salía y el PDF fallaba, cada reintento volvía a mandar el saludo al cliente. Ahora el reintento manda solo el PDF, y si el servidor de WhatsApp recibe el PDF pero no confirma, no se repite y queda un aviso en los eventos para verificarlo.",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://sacfin-emisor-updates.vercel.app/SacfinEmisor-1.9.30-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2Z3THNhSnFoOHp4ZjFkR0NreUtrVzFlUmc4UThwaWpHTG9pZFRjOGgwdTlCVmx5REtGT29tUWJlZnB1NVo2Z0ZMYVJ3eUE5a1lxemFJT1hUSnBzSnNMWHUrVUFwd2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODcwNTQ3CWZpbGU6U2FjZmluIEVtaXNvcl8xLjkuMzBfeDY0LXNldHVwLmV4ZQo4N2x5QVJOQ1k4MURQdmdQZ0VKeC9hbnJDRTJrbHNESE4vTGJYV0VIeWhFNkdubFRZZVhPWUtLV2EvUGE2QnA1RTJ6TXcwY0NCRXgra0FYdWFJdDZDQT09Cg=="
+    }
+  }
+}
