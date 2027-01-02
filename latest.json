@@ -1,0 +1,10 @@
+{
+  "version": "1.9.37",
+  "notes": "1.9.37 evita que el SRI devuelva un comprobante por un salto de línea oculto en la dirección u otro dato del cliente (error 35, «archivo no cumple estructura XML»). Esos saltos suelen venir de datos migrados o pegados desde otro programa; ahora salen como un espacio en facturas, notas de crédito y retenciones. La ficha del cliente no se modifica.",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://sacfin-emisor-updates.vercel.app/SacfinEmisor-1.9.37-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK2Z3THNhSnFoODZWMDNrM0pRdWk1ZjdjVFN3RHlxa1M4bW1IQ0Q5bCsvS1RZOThzY1Z4bXlHZStMaXd1aUhkU3IzVkhVSFlvNmdtR1hwZ3pLNStHVnA0bXJSa3JMWXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA4ODg3CWZpbGU6U2FjZmluIEVtaXNvcl8xLjkuMzdfeDY0LXNldHVwLmV4ZQo5eDJwSXNTc2hRV0hZVEZpMTB2N2VXaThHaFczVzR2aTVrNGFWSlpyU2ltanNLQjd5N2hmVnhaL2VhVitaeU0weWtnclZiS1FCVnAzYnBuTkp3b0hDUT09Cg=="
+    }
+  }
+}
